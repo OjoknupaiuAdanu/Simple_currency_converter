@@ -1,0 +1,96 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #596339;
+    color: #0e0d0d;
+}
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+.right h1{
+    font-size: 55px;
+    margin: 170px 0 0 60px;
+}
+.right p{
+    margin-left: 60px;
+}
+.left h4{
+    margin: 10px 0 0 150px;
+    font-size: 2rem; 
+}
+.left form{
+    height: 80vh;
+    background-color: #26300a;
+    width: 420px;
+    margin: 5px 0 1px 10%;
+    border-radius: 8px;
+    padding: 30px;
+}
+.left form input{
+    width: 100%;
+    border-radius: 6px;
+    height: 40px;
+    padding: 8px;
+    border: none;
+    margin-bottom: 15px;
+}
+.left form div{
+    width: 95%;
+    margin-bottom: 5px;
+    height: 50px;
+    padding: 25px 0 0 4px;
+}
+.left form label{
+    padding: 2px 0;
+    margin: 2px;
+    background: transparent;
+}
+#poundsId{
+    background-color: #445035;
+}
+#eurosId{
+    background-color: #414539;
+}
+label.dollerz{
+    font-size: 1rem;
+}
+
+/* Tablet Style*/
+@media screen and (max-width:1028px) {
+    .content{
+        display: inline-block;
+        width: 35rem;
+    }
+    .right{
+        position: relative;
+        bottom: 7rem;
+    }
+    .left{
+        position: relative;
+        bottom: 5rem;
+    }
+    .left form{
+        height: 45vh;
+    }
+    .left form label{
+        margin-bottom: 1rem;
+    }
+}
+
+/* Smaller Screen */
+@media screen and (max-width:760px) {
+    .content{
+        display: block;
+        width: 23rem;
+    }
+    .left h4{
+        right: 5rem;
+        position: relative;
+    }
+    .left form{
+        width: 15rem;
+    }
+}
